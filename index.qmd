@@ -1,0 +1,20 @@
+---
+title: "Gennifer Gutierrez"
+about:
+  template: trestles
+  image: Profile_picture.jpg
+  image-shape: rectangle
+  links: 
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/gennifer-gutierrez
+    - icon: envelope
+      text: Email
+      href: mailto:gennifergutierrez@outlook.com
+---
+
+## About Me
+
+My name is Gennifer Gutierrez and I am a Junior at the University of Arkansas going for my Bachelor's of Science in Industrial Engineering with expected graduation date of May 2028.
+
+I am passionate about applying engineering principles to solve real-world challenges and contribute to organizational growth.
