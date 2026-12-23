@@ -12,7 +12,7 @@
 <meta name="author" content="Rachel Webb">
 <meta name="dcterms.date" content="2026-12-03">
 
-<title>Warehouse Slotting &amp; Replenishment Analysis (Design Studio 3) – Gennifer Gutierrez</title>
+<title>Warehouse Slotting &amp; Replenishment Analysis – Gennifer Gutierrez</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -296,7 +296,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Warehouse Slotting &amp; Replenishment Analysis (Design Studio 3)</h1>
+      <h1 class="title">Warehouse Slotting &amp; Replenishment Analysis</h1>
                                 <div class="quarto-categories">
                 <div class="quarto-category">Facility Logistics</div>
                 <div class="quarto-category">Warehouse Operations</div>
@@ -343,23 +343,34 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="project-summary" class="level2">
 <h2 class="anchored" data-anchor-id="project-summary">Project Summary</h2>
-<p>For Design Studio 3, we developed an Excel-based tool for analyzing warehouse slotting, order picking, and inventory replenishment. The purpose of the project was to evaluate warehouse operations using SKU demand, storage locations, picking distances, and replenishment requirements.</p>
+<p>For Design Studio 3, we developed an Excel-based tool focused on warehouse slotting, order picking, and inventory replenishment. Our goal was to create a tool that could organize SKU information, evaluate storage locations, calculate picking distances, and analyze replenishment needs. The workbook was designed to handle up to 500 SKUs and bring several warehouse operations calculations together in one place.</p>
 </section>
 <section id="project-development-process" class="level2">
 <h2 class="anchored" data-anchor-id="project-development-process">Project Development Process</h2>
-<p>di</p>
+<p>We organized the workbook into separate sections, including SKU Information, System Inputs, Slotting Calculations, Replenishment Calculations, and Pick Lists. Each section was designed to handle a different part of the warehouse analysis.</p>
+<p>For the slotting portion, we used SKU demand information and storage locations to calculate picking distances. The workbook measures both east-west distance and north-south distance. It uses demand-weighted average distance to evaluate the overall slotting arrangement.</p>
+<p>For the replenishment portion, we included information such as demand rates, pick-face capacities, reorder points, number of operators, and average replenishment time. We also used an M/M/s queueing model to analyze replenishment operations and evaluate operator utilization.</p>
 </section>
 <section id="key-features" class="level2">
 <h2 class="anchored" data-anchor-id="key-features">Key Features</h2>
-<p>dd</p>
+<ul>
+<li><p><strong>SKU Management</strong>: Organizes information for up to 500 SKUs, making it easier to manage product and demand information.</p></li>
+<li><p><strong>Slotting Analysis</strong>: Calculates travel distances between storage locations and helps evaluate how products are arranged in the warehouse.</p></li>
+<li><p><strong>Replenishment Analysis</strong>: Uses demand rates, pick-face capacities, and reorder points to evaluate replenishment needs.</p></li>
+<li><p><strong>Dynamic Pick List</strong>: Generates a pick list that calculates the travel distance required to complete the selected picks.</p></li>
+<li><p><strong>Queueing Analysis</strong>: Uses an M/M/s model to evaluate replenishment workload and operator utilization.</p></li>
+</ul>
 </section>
 <section id="analysis-results" class="level2">
 <h2 class="anchored" data-anchor-id="analysis-results">Analysis &amp; Results</h2>
-<p>dd</p>
+<p>Our workbook brings together slotting, picking, and replenishment calculations to help evaluate different parts of warehouse operations. The slotting analysis calculates travel distances and demand-weighted average distance, which can be used to compare how different storage arrangements affect picking travel.</p>
+<p>The replenishment analysis looks at inventory needs and the time required for replenishment. By including the number of operators and average replenishment time in the M/M/s model, we can also evaluate operator workload and utilization.</p>
+<p>Overall, our completed workbook provides a way to organize warehouse information and use calculations to better understand picking distances, inventory replenishment, and staffing needs. It also allows users to update inputs and see how those changes affect the calculations.</p>
 </section>
 <section id="reflection" class="level2">
 <h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
-<p>dd</p>
+<p>Through this project, we gained a better understanding of how different warehouse operations connect, especially inventory management, product placement, order picking, and replenishment. One of our main challenges was organizing the workbook so that the different calculations worked together and were easy to follow.</p>
+<p>We also gained more experience using Excel to build a tool that goes beyond basic calculations. We learned how to apply concepts such as load-distance analysis and queueing theory to a warehouse setting. Overall, this project gave us a better understanding of how industrial engineering methods can be used to evaluate and support warehouse operations.</p>
 
 
 </section>
