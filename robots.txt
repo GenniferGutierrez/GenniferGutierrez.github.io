@@ -1,1 +1,1 @@
-Sitemap: https://gennifer.quarto.pub/website/sitemap.xml
+Sitemap: https://GenniferGutierrez.github.io/sitemap.xml
