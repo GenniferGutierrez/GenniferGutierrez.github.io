@@ -83,41 +83,13 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-date','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-facility-logistics'] = new List('listing-facility-logistics', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-simulation .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-simulation'] = new List('listing-simulation', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -146,34 +118,6 @@ ul.task-list li input[type="checkbox"] {
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-data-analytics'] = new List('listing-data-analytics', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-project-management .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-project-management'] = new List('listing-project-management', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -464,8 +408,32 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="facility-logistics">Facility Logistics</h2>
 <div id="listing-facility-logistics" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797995405555" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<a href="./project_groups/facility logistics/design-studio-1.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="RmFjaWxpdHklMjBMb2dpc3RpY3MlMkNXYXJlaG91c2UlMjBPcGVyYXRpb25zJTJDSW52ZW50b3J5JTIwTWFuYWdlbWVudA==" data-listing-date-sort="1796277600000" data-listing-file-modified-sort="1798001256079" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<a href="./project_groups/facility logistics/design-studio-3/design-studio-3.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./project_groups/facility logistics/design-studio-3/warehouse_slotting.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Warehouse Slotting &amp; Replenishment Analysis (Design Studio 3)
+</h5>
+<div class="card-text listing-description delink">
+For Design Studio 3, we developed an Excel-based tool for analyzing warehouse slotting, order picking, and inventory replenishment. The purpose of the project was to…
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Gennifer Gutierrez, Audrey Duncan, Fernando Nunez, Rachel Webb
+</div>
+<div class="listing-date">
+Dec 3, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797999442123" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./project_groups/facility logistics/design-studio-1/design-studio-1.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
 <div class="card-body post-contents">
@@ -483,59 +451,13 @@ design-studio-1
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797995405555" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<a href="./project_groups/facility logistics/design-studio-2.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797995405555" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./project_groups/facility logistics/design-studio-2/design-studio-2.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 design-studio-2
-</h5>
-<div class="card-text listing-description delink">
-
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
-
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797995405557" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<a href="./project_groups/facility logistics/design-studio-3.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-design-studio-3
-</h5>
-<div class="card-text listing-description delink">
-
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
-
-</div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="simulation" class="level2">
-<h2 class="anchored" data-anchor-id="simulation">Simulation</h2>
-<div id="listing-simulation" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797995405559" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<a href="./project_groups/simulation/simulation project.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-simulation project
 </h5>
 <div class="card-text listing-description delink">
 
@@ -556,11 +478,11 @@ simulation project
 <h2 class="anchored" data-anchor-id="data-analytics">Data Analytics</h2>
 <div id="listing-data-analytics" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="QW5hbHlzaXMlMkNQb3dlclBvaW50JTJDUHJlc2VudGF0aW9uJTJDRGVzaWduJTJDQ29kZQ==" data-listing-date-sort="1764741600000" data-listing-file-modified-sort="1797998029757" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="580">
+<div class="g-col-1" data-index="0" data-categories="QW5hbHlzaXMlMkNQb3dlclBvaW50JTJDUHJlc2VudGF0aW9uJTJDRGVzaWduJTJDQ29kZQ==" data-listing-date-sort="1764741600000" data-listing-file-modified-sort="1797999884379" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="580">
 <a href="./project_groups/data analytics/spotify/spotify_project.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./project_groups/data analytics/spotify/cover_photo.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./project_groups/data analytics/spotify/spotify.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -571,7 +493,7 @@ For this data visualization project we used a data set about released Spotify tr
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
-Me , Austin Bradley, Catherine Henry, Samantha Kollasch
+Gennifer Gutierrez, Austin Bradley, Catherine Henry, Samantha Kollasch
 </div>
 <div class="listing-date">
 Dec 3, 2025
@@ -580,11 +502,11 @@ Dec 3, 2025
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="SmF2YSUyQ1ZhYWRpbiUyQ1RhYmxlc2F3JTJDQW5hbHlzaXMlMkNDb2Rl" data-listing-date-sort="1777957200000" data-listing-file-modified-sort="1797995405553" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="722">
+<div class="g-col-1" data-index="1" data-categories="SmF2YSUyQ1ZhYWRpbiUyQ1RhYmxlc2F3JTJDQW5hbHlzaXMlMkNDb2Rl" data-listing-date-sort="1777957200000" data-listing-file-modified-sort="1798000105192" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="722">
 <a href="./project_groups/data analytics/stormshield/stormshield_project.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./project_groups/data analytics/stormshield/cover_page.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./project_groups/data analytics/stormshield/stormshield.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -595,7 +517,7 @@ For our project, we combined historical tornado records, radar station data, reg
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
-Me , Gayle Taylor
+Gennifer Gutierrez, Gayle Taylor
 </div>
 <div class="listing-date">
 May 5, 2026
@@ -607,37 +529,6 @@ May 5, 2026
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-</section>
-<section id="project-management" class="level2">
-<h2 class="anchored" data-anchor-id="project-management">Project Management</h2>
-<div id="listing-project-management" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797995405558" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<a href="./project_groups/project management/project management project.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-project management project
-</h5>
-<div class="card-text listing-description delink">
-
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
-
-</div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-<hr>
-</section>
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"></h2>
 
 
 

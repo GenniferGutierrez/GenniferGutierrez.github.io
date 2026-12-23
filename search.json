@@ -81,35 +81,21 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "No matching items"
+    "text": "Gennifer Gutierrez, Audrey Duncan, Fernando Nunez, Rachel Webb\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects.html#facility-logistics",
     "href": "projects.html#facility-logistics",
     "title": "Projects",
     "section": "",
-    "text": "No matching items"
-  },
-  {
-    "objectID": "projects.html#simulation",
-    "href": "projects.html#simulation",
-    "title": "Projects",
-    "section": "Simulation",
-    "text": "Simulation\n\n\n\n\n\n\n\n\nsimulation project\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Gennifer Gutierrez, Audrey Duncan, Fernando Nunez, Rachel Webb\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects.html#data-analytics",
     "href": "projects.html#data-analytics",
     "title": "Projects",
     "section": "Data Analytics",
-    "text": "Data Analytics\n\n\n\n\n\n\n\n\n\n\nSpotify Track Data Analysis & Visualization\n\n\n\n\n\n\nMe , Austin Bradley, Catherine Henry, Samantha Kollasch\n\n\nDec 3, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nStormShield - Tornado Risk & Radar Coverage Analysis\n\n\n\n\n\n\nMe , Gayle Taylor\n\n\nMay 5, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects.html#project-management",
-    "href": "projects.html#project-management",
-    "title": "Projects",
-    "section": "Project Management",
-    "text": "Project Management\n\n\n\n\n\n\n\n\nproject management project\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Data Analytics\n\n\n\n\n\n\n\n\n\n\nSpotify Track Data Analysis & Visualization\n\n\n\n\n\n\nGennifer Gutierrez, Austin Bradley, Catherine Henry, Samantha Kollasch\n\n\nDec 3, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nStormShield - Tornado Risk & Radar Coverage Analysis\n\n\n\n\n\n\nGennifer Gutierrez, Gayle Taylor\n\n\nMay 5, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -144,34 +130,76 @@
     "href": "project_groups/data analytics/spotify/spotify_project.html#how-has-the-average-song-length-changed-over-the-last-25-years",
     "title": "Spotify Track Data Analysis & Visualization",
     "section": "How has the average song length changed over the last 25 years?",
-    "text": "How has the average song length changed over the last 25 years?\n\n\n\nThis is an interesting question because it shows how song production has changed due to what is popular at the time. If shorter songs performed better than longer ones than over time we will see song length decrease. To answer this question we used pivot tables in excel. Using the average song length of a given year, and graphing it against the corresponding year on a time-series plot we can answer the above question. By developing this chart (shown above) it can be clearly shown that song length has been decreasing over the last 25 years."
+    "text": "How has the average song length changed over the last 25 years?\n\nThis is an interesting question because it shows how song production has changed due to what is popular at the time. If shorter songs performed better than longer ones than over time we will see song length decrease. To answer this question we used pivot tables in excel. Using the average song length of a given year, and graphing it against the corresponding year on a time-series plot we can answer the above question. By developing this chart (shown above) it can be clearly shown that song length has been decreasing over the last 25 years."
   },
   {
     "objectID": "project_groups/data analytics/spotify/spotify_project.html#is-there-is-a-relationship-between-genres-and-the-number-of-songs-produced-over-the-past-25-years",
     "href": "project_groups/data analytics/spotify/spotify_project.html#is-there-is-a-relationship-between-genres-and-the-number-of-songs-produced-over-the-past-25-years",
     "title": "Spotify Track Data Analysis & Visualization",
     "section": "Is there is a relationship between genres and the number of songs produced over the past 25 years?",
-    "text": "Is there is a relationship between genres and the number of songs produced over the past 25 years?\n\n\n\nWe asked this question because we were interested to see if there were any genres that had a lot of songs made that we weren’t as familiar with. We used Excel to filter the data to be just from 2000 to 2025. We then used a pivot table to view the count of songs for each genre. We were then able to sort the data by count so that the data would range from most to least songs produced in each genre. The image above shows the bar chart that we developed for this question."
+    "text": "Is there is a relationship between genres and the number of songs produced over the past 25 years?\n\nWe asked this question because we were interested to see if there were any genres that had a lot of songs made that we weren’t as familiar with. We used Excel to filter the data to be just from 2000 to 2025. We then used a pivot table to view the count of songs for each genre. We were then able to sort the data by count so that the data would range from most to least songs produced in each genre. The image above shows the bar chart that we developed for this question."
   },
   {
     "objectID": "project_groups/data analytics/spotify/spotify_project.html#what-is-the-distribution-of-the-popularity-of-songs-and-the-number-of-produced",
     "href": "project_groups/data analytics/spotify/spotify_project.html#what-is-the-distribution-of-the-popularity-of-songs-and-the-number-of-produced",
     "title": "Spotify Track Data Analysis & Visualization",
     "section": "What is the distribution of the popularity of songs and the number of produced?",
-    "text": "What is the distribution of the popularity of songs and the number of produced?\n\n\n\nWe were interested to see how many songs would actually reach a high popularity rating. To help answer, we adjusted the timeline to the past 25 years. We used the popularity rating out of 100 and the count of those values to create a histogram. We created a pivot table to count the data and arranged it based on popularity bins. Based on the graph above we found that very few songs reached a higher popularity rating, while the majority of songs fell within a mid-range or lower range score. This distribution above shows that highly popular songs are less common meaning a songs widespread success is harder to achieve."
+    "text": "What is the distribution of the popularity of songs and the number of produced?\n\nWe were interested to see how many songs would actually reach a high popularity rating. To help answer, we adjusted the timeline to the past 25 years. We used the popularity rating out of 100 and the count of those values to create a histogram. We created a pivot table to count the data and arranged it based on popularity bins. Based on the graph above we found that very few songs reached a higher popularity rating, while the majority of songs fell within a mid-range or lower range score. This distribution above shows that highly popular songs are less common meaning a songs widespread success is harder to achieve."
   },
   {
-    "objectID": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-effect-its-danceability-score",
-    "href": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-effect-its-danceability-score",
+    "objectID": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-affect-its-danceability-score",
+    "href": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-affect-its-danceability-score",
     "title": "Spotify Track Data Analysis & Visualization",
-    "section": "How does the tempo of a song effect its danceability score?",
-    "text": "How does the tempo of a song effect its danceability score?"
+    "section": "How does the tempo of a song affect its danceability score?",
+    "text": "How does the tempo of a song affect its danceability score?"
   },
   {
     "objectID": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-effect-its-danceability-score-we-were-curious-to-see-if-a-song-with-a-high-tempo-produced-a-high-danceability-score.-for-this-question-we-used-excel-and-filtered-the-data-to-only-include-the-last-25-years.-then-we-used-this-filtered-data-to-make-a-scatter-plot-to-show-the-relationship-between-the-tempo-of-a-song-in-beats-per-minute-and-the-danceability-of-the-song-on-a-scale-from-0-to-100-percent.-the-image-above-shows-a-positive-relationship-between-the-danceability-and-the-tempo.",
     "href": "project_groups/data analytics/spotify/spotify_project.html#how-does-the-tempo-of-a-song-effect-its-danceability-score-we-were-curious-to-see-if-a-song-with-a-high-tempo-produced-a-high-danceability-score.-for-this-question-we-used-excel-and-filtered-the-data-to-only-include-the-last-25-years.-then-we-used-this-filtered-data-to-make-a-scatter-plot-to-show-the-relationship-between-the-tempo-of-a-song-in-beats-per-minute-and-the-danceability-of-the-song-on-a-scale-from-0-to-100-percent.-the-image-above-shows-a-positive-relationship-between-the-danceability-and-the-tempo.",
     "title": "Spotify Track Data Analysis & Visualization",
     "section": "",
-    "text": "We were curious to see if a song with a high tempo produced a high danceability score. For this question, we used Excel and filtered the data to only include the last 25 years. Then we used this filtered data to make a scatter plot to show the relationship between the tempo of a song in Beats Per Minute and the Dancability of the Song on a Scale from 0% to 100%. The image above shows a positive relationship between the danceability and the tempo."
+    "text": "We were curious to see if a song with a high tempo produced a high danceability score. For this question, we used Excel and filtered the data to only include the last 25 years. Then we used this filtered data to make a scatter plot to show the relationship between the tempo of a song in Beats Per Minute and the Danceability of the Song on a Scale from 0% to 100%. The image above shows a positive relationship between the danceability and the tempo."
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "",
+    "text": "For Design Studio 3, we developed an Excel-based tool for analyzing warehouse slotting, order picking, and inventory replenishment. The purpose of the project was to evaluate warehouse operations using SKU demand, storage locations, picking distances, and replenishment requirements."
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html#project-summary",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html#project-summary",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "",
+    "text": "For Design Studio 3, we developed an Excel-based tool for analyzing warehouse slotting, order picking, and inventory replenishment. The purpose of the project was to evaluate warehouse operations using SKU demand, storage locations, picking distances, and replenishment requirements."
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html#project-development-process",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html#project-development-process",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "Project Development Process",
+    "text": "Project Development Process\ndi"
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html#key-features",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html#key-features",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "Key Features",
+    "text": "Key Features\ndd"
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html#analysis-results",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html#analysis-results",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "Analysis & Results",
+    "text": "Analysis & Results\ndd"
+  },
+  {
+    "objectID": "project_groups/facility logistics/design-studio-3/design-studio-3.html#reflection",
+    "href": "project_groups/facility logistics/design-studio-3/design-studio-3.html#reflection",
+    "title": "Warehouse Slotting & Replenishment Analysis (Design Studio 3)",
+    "section": "Reflection",
+    "text": "Reflection\ndd"
   }
 ]
