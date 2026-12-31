@@ -348,8 +348,26 @@ ul.task-list li input[type="checkbox"] {
 <section id="project-development-process" class="level2">
 <h2 class="anchored" data-anchor-id="project-development-process">Project Development Process</h2>
 <p>We organized the workbook into separate sections, including SKU Information, System Inputs, Slotting Calculations, Replenishment Calculations, and Pick Lists. Each section was designed to handle a different part of the warehouse analysis.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="SKU Information.png" class="img-fluid figure-img"></p>
+<figcaption>SKU Information and System Inputs</figcaption>
+</figure>
+</div>
 <p>For the slotting portion, we used SKU demand information and storage locations to calculate picking distances. The workbook measures both east-west distance and north-south distance. It uses demand-weighted average distance to evaluate the overall slotting arrangement.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Slotting and Replenishment.png" class="img-fluid figure-img"></p>
+<figcaption>Slotting Calculations and Replenishment Calculations</figcaption>
+</figure>
+</div>
 <p>For the replenishment portion, we included information such as demand rates, pick-face capacities, reorder points, number of operators, and average replenishment time. We also used an M/M/s queueing model to analyze replenishment operations and evaluate operator utilization.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Analysis.png" class="img-fluid figure-img"></p>
+<figcaption>Analysis and M/M/s Calculations</figcaption>
+</figure>
+</div>
 </section>
 <section id="key-features" class="level2">
 <h2 class="anchored" data-anchor-id="key-features">Key Features</h2>
@@ -360,17 +378,24 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong>Dynamic Pick List</strong>: Generates a pick list that calculates the travel distance required to complete the selected picks.</p></li>
 <li><p><strong>Queueing Analysis</strong>: Uses an M/M/s model to evaluate replenishment workload and operator utilization.</p></li>
 </ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="Pick List.png" class="img-fluid figure-img"></p>
+<figcaption>Pick List</figcaption>
+</figure>
+</div>
 </section>
 <section id="analysis-results" class="level2">
 <h2 class="anchored" data-anchor-id="analysis-results">Analysis &amp; Results</h2>
-<p>Our workbook brings together slotting, picking, and replenishment calculations to help evaluate different parts of warehouse operations. The slotting analysis calculates travel distances and demand-weighted average distance, which can be used to compare how different storage arrangements affect picking travel.</p>
-<p>The replenishment analysis looks at inventory needs and the time required for replenishment. By including the number of operators and average replenishment time in the M/M/s model, we can also evaluate operator workload and utilization.</p>
-<p>Overall, our completed workbook provides a way to organize warehouse information and use calculations to better understand picking distances, inventory replenishment, and staffing needs. It also allows users to update inputs and see how those changes affect the calculations.</p>
+<p>After putting the different parts of our workbook together, we were able to create a tool that looks at several important areas of warehouse operations. The slotting calculations help us understand how product placement affects picking travel by measuring distances and calculating the demand-weighted average distance. This gives users a way to evaluate different storage arrangements and see how they may affect travel throughout the warehouse.</p>
+<p>The replenishment and queueing calculations allow us to look at inventory needs alongside operator workload. By using the M/M/s model, we can evaluate operator utilization and better understand how staffing relates to replenishment operations. The dynamic pick list also connects the SKU and storage information to the picking process by calculating the travel distance for selected picks.</p>
+<p>Overall, our workbook brings these calculations into one tool making it easier to examine warehouse slotting, picking, and replenishment together. It also allows users to change the inputs and see how those changes affect the results, helping them better understand the impact of different warehouse decisions.</p>
 </section>
 <section id="reflection" class="level2">
 <h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
-<p>Through this project, we gained a better understanding of how different warehouse operations connect, especially inventory management, product placement, order picking, and replenishment. One of our main challenges was organizing the workbook so that the different calculations worked together and were easy to follow.</p>
-<p>We also gained more experience using Excel to build a tool that goes beyond basic calculations. We learned how to apply concepts such as load-distance analysis and queueing theory to a warehouse setting. Overall, this project gave us a better understanding of how industrial engineering methods can be used to evaluate and support warehouse operations.</p>
+<p>Through this project, we gained a better understanding of how different warehouse operations connect, especially inventory management, product placement, order picking, and replenishment. One of our main challenges was organizing the workbook so that the different calculations worked together and were easy to follow. We also had to make sure the information and calculations were organized in a way that made the tool practical to use.</p>
+<p>Working on this project as a group also helped us improve our communication and teamwork skills. Dividing responsibilities and bringing our different parts together taught us the importance of staying organized and making sure everything worked together as a complete tool.</p>
+<p>We also gained more experience using Excel to build something beyond basic calculations. We learned how to apply concepts such as load-distance analysis and queueing theory to a warehouse setting. Overall, this project helped us better understand how industrial engineering methods can be used to alayze warehouse operations and support decision-making.</p>
 
 
 </section>
